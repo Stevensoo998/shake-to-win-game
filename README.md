@@ -21,13 +21,3 @@ A mobile-exclusive web game built with HTML, CSS, JavaScript, and PHP. Players s
 - Integration: Google Apps Script Web App → Google Sheets
 
 ---
-
-## 🔧 Local Setup Instructions
-
-> ⚠️ PHP is required to run this project locally.
-
-### 1. Clone this repo
-
-```bash
-git clone https://github.com/Stevensoo998/shake-to-win-game.git
-cd shake-to-win-game
