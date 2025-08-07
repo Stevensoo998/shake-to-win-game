@@ -29,5 +29,5 @@ A mobile-exclusive web game built with HTML, CSS, JavaScript, and PHP. Players s
 ### 1. Clone this repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/shake-to-win-game.git
+git clone https://github.com/Stevensoo998/shake-to-win-game.git
 cd shake-to-win-game
